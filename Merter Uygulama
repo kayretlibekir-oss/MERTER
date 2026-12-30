@@ -1,0 +1,134 @@
+✓ İşlem tamamlandı.
+
+İHH Merter
+Saha Operasyon & Esnaf Takip
+0
+TOPLAM
+0
+TAMAM
+0
+GİDİLEN
+0
+BEKLEYEN
+
+Genel Saha Hakimiyeti %0 Tamamlandı
+
+
+
+Tamamlanan (Yeşil) Gidilen (Mavi) Bekleyen (Kırmızı)
+Yeni Esnaf Ekle Excel İndir
+Hızlı Filtreler
+Tümü Kumbara Aktif Tekrar Gidilecek Kapalı / Taşındı Adres Güncellenecek
+Sokak & İş Merkezi Analizi
+0 Bölge
+
+Esnaflar & Kartvizit
++ Yeni Esnaf
+              Tüm Sokaklar
+            
+              Tüm Durumlar
+              Yeşil (Tamamlandı)
+              Mavi (Gidildi)
+              Kırmızı (Bekliyor)
+              Kumbara Aktif
+              Tekrar Gidilecek
+              Kapalı / Taşındı
+              Adres Güncellenecek
+            
+0 esnaf listeleniyor Filtreleri Temizle
+Hızlı Kartvizit Tara (OCR)
+Kartvizit fotoğrafından yeni esnaf oluştur veya güncelle.
+Tara
+
+Otomatik Ziyaret Planlama
+Bekleyen, tekrar gidilecek ve kumbara takip esnaflarını sokak/han yakınlığına göre sıralar.
+Günlük Hedef:
+              5 Esnaf
+              10 Esnaf
+              15 Esnaf
+              20 Esnaf
+             Otomatik Planla
+
+
+0 ₺
+Toplam Nakdi
+0 Adet
+Ayni Kalem/Adet
+0
+Bu Ay Kayıt
++ Yeni Bağış Kaydı Excel İndir
+Tümü Nakdi Bağış Ayni Bağış
+
+Aylık Raporlama
+Seçilen dönemin saha ve bağış özeti.
+Toplam Ziyaret / Kayıt
+0
+Tamamlanma Oranı
+%0
+Aylık Nakdi Bağış
+0 ₺
+Aylık Ayni Bağış
+0 Adet
+Durum Dağılımı (Dönem)
+
+Sokak Bazlı Performans
+
+Raporu Excel İndir Yazdır / PDF Kaydet
+Toplu Excel / CSV İçe Aktar
+Hem standart şablon başlıklarını (Firma Adı, Yetkili, Telefon, Sokak / Cadde...) hem de farklı sütun adlarını (FİRMA, AD-SOYAD, İLETİŞİM, ADRES...) otomatik tanır.
+Excel (.xlsx) veya CSV Dosyası Seç
+Telefonun Dosyalar klasöründen yükleyin
+Örnek Şablon İndir Mevcut Listeyi İndir
+Özet Esnaflar Planla Bağışlar Rapor
+Yeni Esnaf Ekle
+✕
+Kartvizit Yükle (Fotoğraf / Kamera)
+Bilgiler otomatik okunur ve aşağıdaki alanlara aktarılır.
+Fotoğraf Seç
+
+Firma Adı *
+Yetkili
+Telefon
+Sokak / Cadde *
+İş Merkezi / Han
+Kat / No
+Kumbara No / Durumu
+Durum
+              Yeşil (Tamamlandı)
+              Mavi (Gidildi)
+              Kırmızı (Bekliyor)
+            
+Son Ziyaret Tarihi
+Notlar
+Kumbara takip Tekrar gidilecek Adres güncelle İstemedi Kapalı/Taşındı
+Sil Kaydet
+Yeni Bağış Kaydı
+✕
+Bağışçı / Esnaf *
+Bağış Türü
+              Nakdi Bağış (TL)
+              Ayni Bağış (Ürün/Malzeme)
+            
+Tarih
+Tutar (TL) *
+Ödeme Yöntemi
+              Nakit
+              Kumbara
+              Havale / EFT
+              Kredi Kartı
+            
+Makbuz No
+Kategori / Ürün *
+Adet / Birim
+Açıklama / Not
+Bağışı Kaydet
+Ayarlar & Veri Yedekleme
+✕
+Tam Yedek İndir (.json)
+Esnaflar, bağışlar ve plan verilerini saklar.
+İndir
+Yedekten Geri Yükle (.json)
+Daha önce aldığınız tam yedeği yükler.
+Seç
+Başlangıç Örnek Verilerini Yükle
+Mevcut verileri temizleyip varsayılan Merter listesini getirir.
